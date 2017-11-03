@@ -10,3 +10,4 @@ This is a to do list for our artificial neural network!
 * Test code
 * visualise
 * compare with other methods (optional)
+* Prepare a presentation
